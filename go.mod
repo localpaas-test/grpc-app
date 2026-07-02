@@ -1,4 +1,4 @@
-module github.com/localpaas-test/grpc-app
+module github.com/hivepaas-test/grpc-app
 
 go 1.25.0
 
